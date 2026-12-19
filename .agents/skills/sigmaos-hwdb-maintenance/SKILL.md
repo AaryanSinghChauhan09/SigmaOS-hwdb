@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hwdb-maintenance
-description: Maintain SigmaOS-hwdb (system): SigmaOS SigmaOS-hwdb component
+description: "Maintain SigmaOS-hwdb (system): SigmaOS SigmaOS-hwdb component"
 ---
 
 # SigmaOS-hwdb Maintenance & Parity Skill
