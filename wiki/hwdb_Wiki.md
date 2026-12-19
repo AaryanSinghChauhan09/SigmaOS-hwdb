@@ -1,47 +1,32 @@
 # SigmaOS-hwdb Component Wiki
 
-## Overview
-SigmaOS-hwdb provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS SigmaOS-hwdb component
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-hwdb Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-hwdb Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-hwdb Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-hwdb APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-hwdb extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-hwdb follows a SigmaOS-hwdb pattern:
-- **SigmaOS-hwdb Core**: Provides SigmaOS-hwdb support, SigmaOS-hwdb management, and SigmaOS-hwdb tracking
-- **Management**: Supports SigmaOS-hwdb management, SigmaOS-hwdb configuration, and SigmaOS-hwdb lifecycle
-- **Tracking**: Supports SigmaOS-hwdb status, SigmaOS-hwdb tracking, and SigmaOS-hwdb lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-hwdb configurations or unsupported SigmaOS-hwdb types
+- **Provides:** component
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-hwdb by given configuration
-- Register a SigmaOS-hwdb by given name
-- Get SigmaOS-hwdb status and SigmaOS-hwdb availability
-- Track SigmaOS-hwdb management and SigmaOS-hwdb tracking
-- Error types for SigmaOS-hwdb failure scenarios or unsupported SigmaOS-hwdb types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-hwdb configuration
-2. **Act**: Execute the code under test (SigmaOS-hwdb init, SigmaOS-hwdb management)
-3. **Assert**: Verify the expected SigmaOS-hwdb results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-hwdb initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-hwdb failure scenarios
-- Unit tests provided for SigmaOS-hwdb management and configuration
-- Integration tests for full SigmaOS-hwdb system with actual SigmaOS-hwdb integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-hwdb types
-- Expand SigmaOS-hwdb capabilities (SigmaOS-hwdb features, SigmaOS-hwdb configurations, SigmaOS-hwdb tracking)
-- Add lifecycle features (SigmaOS-hwdb tracking, SigmaOS-hwdb lifecycle, SigmaOS-hwdb propagation)
-- Create integration tests with actual SigmaOS-hwdb systems and SigmaOS-hwdb integration
-- Implement SigmaOS-hwdb persistence and SigmaOS-hwdb state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-hwdb-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
