@@ -3,7 +3,7 @@ name = "SigmaOS-hwdb"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-hwdb component"
+description = "SigmaOS-hwdb — udev hardware database CLI"
 upstream = []
 
 [contract]
