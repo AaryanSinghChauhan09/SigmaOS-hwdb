@@ -7,7 +7,7 @@ description = "SigmaOS-hwdb — udev hardware database CLI"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-hwdb"]
 depends_on = []
 
 [maturity]
