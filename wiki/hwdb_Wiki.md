@@ -4,7 +4,7 @@ SigmaOS-hwdb — udev hardware database CLI
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-hwdb`
 - **Maturity:** Implemented
 - **Language:** rust
 
