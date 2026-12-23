@@ -1,6 +1,6 @@
 # SigmaOS-hwdb
 
-- **Description:** SigmaOS-hwdb — udev hardware database CLI
+- **Description:** Udev hardware database CLI
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~549 non-empty LOC
 - **Tests:** `tests/` present

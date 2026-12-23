@@ -1,10 +1,10 @@
 # SigmaOS-hwdb
 
-SigmaOS-hwdb — udev hardware database CLI.
+Udev hardware database CLI.
 
 ## Overview
 
-`SigmaOS-hwdb` — SigmaOS-hwdb — udev hardware database CLI. It follows the fleet-wide
+`SigmaOS-hwdb` — Udev hardware database CLI. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

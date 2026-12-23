@@ -1,6 +1,6 @@
 # SigmaOS-hwdb Component Wiki
 
-SigmaOS-hwdb — udev hardware database CLI
+Udev hardware database CLI
 
 ## Component contract
 
