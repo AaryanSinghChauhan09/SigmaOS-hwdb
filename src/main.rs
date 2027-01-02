@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! SigmaOS-hwdb — udev hardware database CLI.
 //!
 //! Commands:
