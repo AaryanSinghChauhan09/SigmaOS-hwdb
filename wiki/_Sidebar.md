@@ -1,6 +1,7 @@
 ## SigmaOS-hwdb
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-hwdb — Development Plan
 - [hwdb_Wiki](hwdb_Wiki.md) — SigmaOS-hwdb Component Wiki
 
 ## Fleet
